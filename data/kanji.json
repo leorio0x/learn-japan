@@ -10833,5 +10833,261 @@
     ],
     "buku": "basic kanji",
     "lesson": "20"
+  },
+  {
+    "id": "knj-540",
+    "kanji": "練習",
+    "furigana": "れんしゅう",
+    "terjemahan": [
+      "Latihan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "毎日\u003c日本語:にほんご\u003eの\u003c練習:れんしゅう\u003eをしていますか。",
+        "arti_pertanyaan": "Apakah kamu berlatih bahasa Jepang setiap hari?",
+        "jawaban": "はい、毎朝\u003c一時間:いちじかん\u003e\u003c練習:れんしゅう\u003eしています。",
+        "arti_jawaban": "Ya, setiap pagi saya berlatih satu jam."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "21"
+  },
+  {
+    "id": "knj-541",
+    "kanji": "習います",
+    "furigana": "ならいます",
+    "terjemahan": [
+      "Belajar (dengan bimbingan/dari orang lain)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c誰:だれ\u003eに\u003c日本語:にほんご\u003eを\u003c習:なら\u003eいますか。",
+        "arti_pertanyaan": "Kamu belajar bahasa Jepang dari siapa?",
+        "jawaban": "\u003c先生:せんせい\u003eに\u003c日本語:にほんご\u003eを\u003c習:なら\u003eいます。",
+        "arti_jawaban": "Saya belajar bahasa Jepang dari guru."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "21"
+  },
+  {
+    "id": "knj-542",
+    "kanji": "学習",
+    "furigana": "がくしゅう",
+    "terjemahan": [
+      "Pembelajaran",
+      "Studi"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c日本語:にほんご\u003eの\u003c学習:がくしゅう\u003eは\u003c楽:たの\u003eしいですか。",
+        "arti_pertanyaan": "Apakah belajar bahasa Jepang itu menyenangkan?",
+        "jawaban": "はい、とても\u003c楽:たの\u003eしいです。",
+        "arti_jawaban": "Ya, sangat menyenangkan."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "21"
+  },
+  {
+    "id": "knj-543",
+    "kanji": "習慣",
+    "furigana": "しゅうかん",
+    "terjemahan": [
+      "Kebiasaan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "あなたの\u003c毎日:まいにち\u003eの\u003c習慣:しゅうかん\u003eは\u003c何:なん\u003eですか。",
+        "arti_pertanyaan": "Apa kebiasaan harianmu?",
+        "jawaban": "\u003c朝:あさ\u003e\u003c早:はや\u003eく\u003c起:お\u003eきるのが\u003c習慣:しゅうかん\u003eです。",
+        "arti_jawaban": "Kebiasaan saya bangun pagi-pagi."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "21"
+  },
+  {
+    "id": "knj-544",
+    "kanji": "勉強",
+    "furigana": "べんきょう",
+    "terjemahan": [
+      "Belajar"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c毎晩:まいばん\u003e\u003c何時間:なんじかん\u003e\u003c勉強:べんきょう\u003eしますか。",
+        "arti_pertanyaan": "Setiap malam berapa jam kamu belajar?",
+        "jawaban": "\u003c二時間:にじかん\u003e\u003c勉強:べんきょう\u003eします。",
+        "arti_jawaban": "Saya belajar dua jam."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "21"
+  },
+  {
+    "id": "knj-545",
+    "kanji": "強い",
+    "furigana": "つよい",
+    "terjemahan": [
+      "Kuat"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c兄:あに\u003eは\u003c体:からだ\u003eが\u003c強:つよ\u003eいですか。",
+        "arti_pertanyaan": "Apakah kakak laki-lakimu kuat badannya?",
+        "jawaban": "はい、とても\u003c強:つよ\u003eくて、スポーツが\u003c得意:とくい\u003eです。",
+        "arti_jawaban": "Ya, dia sangat kuat dan pandai berolahraga."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "21"
+  },
+  {
+    "id": "knj-546",
+    "kanji": "研究",
+    "furigana": "けんきゅう",
+    "terjemahan": [
+      "Penelitian",
+      "Riset"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c何:なに\u003eを\u003c研究:けんきゅう\u003eしていますか。",
+        "arti_pertanyaan": "Apa yang sedang kamu teliti?",
+        "jawaban": "\u003c日本:にほん\u003eの\u003c歴史:れきし\u003eを\u003c研究:けんきゅう\u003eしています。",
+        "arti_jawaban": "Saya sedang meneliti sejarah Jepang."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "21"
+  },
+  {
+    "id": "knj-547",
+    "kanji": "留学",
+    "furigana": "りゅうがく",
+    "terjemahan": [
+      "Belajar di luar negeri"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c日本:にほん\u003eへ\u003c留学:りゅうがく\u003eしたいですか。",
+        "arti_pertanyaan": "Apakah kamu ingin belajar di Jepang?",
+        "jawaban": "はい、\u003c来年:らいねん\u003e\u003c日本:にほん\u003eへ\u003c留学:りゅうがく\u003eします。",
+        "arti_jawaban": "Ya, tahun depan saya akan belajar di Jepang."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "21"
+  },
+  {
+    "id": "knj-548",
+    "kanji": "質",
+    "furigana": "しつ",
+    "terjemahan": [
+      "Kualitas"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "この\u003c質:しつ\u003eはいいですか。",
+        "arti_pertanyaan": "Apakah kualitas ini bagus?",
+        "jawaban": "いいえ、この\u003c質:しつ\u003eはあまりよくないです。",
+        "arti_jawaban": "Tidak, kualitas ini kurang bagus."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "21"
+  },
+  {
+    "id": "knj-549",
+    "kanji": "質問",
+    "furigana": "しつもん",
+    "terjemahan": [
+      "Pertanyaan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c何:なに\u003eか\u003c質問:しつもん\u003eがありますか。",
+        "arti_pertanyaan": "Apakah ada pertanyaan?",
+        "jawaban": "はい、\u003c質問:しつもん\u003eが\u003c二:ふた\u003eつあります。",
+        "arti_jawaban": "Ya, saya ada dua pertanyaan."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "21"
+  },
+  {
+    "id": "knj-550",
+    "kanji": "問",
+    "furigana": "とい",
+    "terjemahan": [
+      "Pertanyaan",
+      "Soal"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "この\u003c問:とい\u003eは\u003c難:むずか\u003eしいですか。",
+        "arti_pertanyaan": "Apakah soal ini sulit?",
+        "jawaban": "いいえ、この\u003c問:とい\u003eは\u003c簡単:かんたん\u003eです。",
+        "arti_jawaban": "Tidak, soal ini mudah."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "21"
+  },
+  {
+    "id": "knj-551",
+    "kanji": "問題",
+    "furigana": "もんだい",
+    "terjemahan": [
+      "Masalah",
+      "Soal (latihan/ujian)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c問題:もんだい\u003eが\u003c全部:ぜんぶ\u003e\u003c分:わ\u003eかりましたか。",
+        "arti_pertanyaan": "Apakah kamu mengerti semua soalnya?",
+        "jawaban": "いいえ、\u003c最後:さいご\u003eの\u003c問題:もんだい\u003eが\u003c分:わ\u003eかりませんでした。",
+        "arti_jawaban": "Tidak, saya tidak mengerti soal yang terakhir."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "21"
+  },
+  {
+    "id": "knj-552",
+    "kanji": "宿題",
+    "furigana": "しゅくだい",
+    "terjemahan": [
+      "Pekerjaan Rumah (PR)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c宿題:しゅくだい\u003eはもう\u003c終:お\u003eわりましたか。",
+        "arti_pertanyaan": "Apakah PR-mu sudah selesai?",
+        "jawaban": "いいえ、まだ\u003c半分:はんぶん\u003eしか\u003c終:お\u003eわっていません。",
+        "arti_jawaban": "Belum, baru setengah yang selesai."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "21"
+  },
+  {
+    "id": "knj-553",
+    "kanji": "答え",
+    "furigana": "こたえ",
+    "terjemahan": [
+      "Jawaban"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "この\u003c問題:もんだい\u003eの\u003c答:こた\u003eえが\u003c分:わ\u003eかりますか。",
+        "arti_pertanyaan": "Apakah kamu tahu jawaban soal ini?",
+        "jawaban": "はい、\u003c答:こた\u003eえは「\u003c三:さん\u003e」です。",
+        "arti_jawaban": "Ya, jawabannya adalah \"tiga\"."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "21"
   }
 ]
