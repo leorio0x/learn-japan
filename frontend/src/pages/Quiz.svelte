@@ -10,6 +10,28 @@
     } from "../lib/quiz.js";
     import Furigana from "../components/Furigana.svelte";
 
+    const KANJI_FLAG_KEY = "lj:quiz-hide-kanji";
+    const FURIGANA_FLAG_KEY = "lj:quiz-hide-furigana";
+
+    function readFlag(key, fallback) {
+        if (typeof window === "undefined") return fallback;
+        try {
+            const raw = window.localStorage.getItem(key);
+            return raw === null ? fallback : raw === "1";
+        } catch {
+            return fallback;
+        }
+    }
+
+    function writeFlag(key, value) {
+        if (typeof window === "undefined") return;
+        try {
+            window.localStorage.setItem(key, value ? "1" : "0");
+        } catch {
+            // penyimpanan tidak tersedia (mis. private mode), abaikan
+        }
+    }
+
     let words = $state([]);
     let loading = $state(true);
     let error = $state("");
@@ -21,7 +43,8 @@
     let rangeInput = $state("");
     let rangeError = $state("");
     let batchSize = $state(10);
-    let hideKanji = $state(false);
+    let hideKanji = $state(readFlag(KANJI_FLAG_KEY, false));
+    let hideFurigana = $state(readFlag(FURIGANA_FLAG_KEY, true));
 
     let questions = $state([]);
     let index = $state(0);
@@ -61,6 +84,7 @@
     const current = $derived(questions[index] ?? null);
     const autoHideKanji = $derived(isDateWord(current?.word));
     const effectiveHideKanji = $derived(hideKanji || autoHideKanji);
+    const hideReading = $derived(hideFurigana && !effectiveHideKanji);
     const total = $derived(questions.length);
     const accuracy = $derived(
         total ? Math.round((correctCount / total) * 100) : 0,
@@ -85,6 +109,16 @@
     ];
 
     onMount(load);
+
+    function toggleKanji() {
+        hideKanji = !hideKanji;
+        writeFlag(KANJI_FLAG_KEY, hideKanji);
+    }
+
+    function toggleFurigana() {
+        hideFurigana = !hideFurigana;
+        writeFlag(FURIGANA_FLAG_KEY, hideFurigana);
+    }
 
     async function load() {
         loading = true;
@@ -245,6 +279,7 @@
         const w = item.word;
         if (item.dir === "jp-id") return (w.terjemahan || []).join(", ");
         if (effectiveHideKanji) return w.furigana;
+        if (hideFurigana) return w.kanji || w.furigana;
         return w.kanji
             ? `${w.kanji} (${w.furigana})`
             : w.furigana;
@@ -427,29 +462,54 @@
         </div>
 
         <div class="mb-3 flex flex-col items-end gap-1">
-            <button
-                type="button"
-                class="flex items-center gap-2 rounded-full border border-steel/30 bg-white/70 px-3.5 py-1.5 text-xs font-semibold text-navy transition hover:bg-white disabled:cursor-not-allowed disabled:opacity-80"
-                onclick={() => (hideKanji = !hideKanji)}
-                aria-pressed={effectiveHideKanji}
-                disabled={autoHideKanji}
-            >
-                <span
-                    class="relative inline-flex h-5 w-9 items-center rounded-full transition {effectiveHideKanji
-                        ? 'bg-sage'
-                        : 'bg-navy/20'}"
+            <div class="flex flex-wrap justify-end gap-2">
+                <button
+                    type="button"
+                    class="flex items-center gap-2 rounded-full border border-steel/30 bg-white/70 px-3.5 py-1.5 text-xs font-semibold text-navy transition hover:bg-white disabled:cursor-not-allowed disabled:opacity-80"
+                    onclick={toggleKanji}
+                    aria-pressed={effectiveHideKanji}
+                    disabled={autoHideKanji}
                 >
                     <span
-                        class="absolute h-4 w-4 rounded-full bg-white shadow transition-all {effectiveHideKanji
-                            ? 'left-4'
-                            : 'left-0.5'}"
-                    ></span>
-                </span>
-                Sembunyikan Kanji
-                <span class="font-jp text-steel"
-                    >({effectiveHideKanji ? "かな" : "漢字"})</span
+                        class="relative inline-flex h-5 w-9 items-center rounded-full transition {effectiveHideKanji
+                            ? 'bg-sage'
+                            : 'bg-navy/20'}"
+                    >
+                        <span
+                            class="absolute h-4 w-4 rounded-full bg-white shadow transition-all {effectiveHideKanji
+                                ? 'left-4'
+                                : 'left-0.5'}"
+                        ></span>
+                    </span>
+                    Sembunyikan Kanji
+                    <span class="font-jp text-steel"
+                        >({effectiveHideKanji ? "かな" : "漢字"})</span
+                    >
+                </button>
+                <button
+                    type="button"
+                    class="flex items-center gap-2 rounded-full border border-steel/30 bg-white/70 px-3.5 py-1.5 text-xs font-semibold text-navy transition hover:bg-white disabled:cursor-not-allowed disabled:opacity-80"
+                    onclick={toggleFurigana}
+                    aria-pressed={hideFurigana}
+                    disabled={effectiveHideKanji}
                 >
-            </button>
+                    <span
+                        class="relative inline-flex h-5 w-9 items-center rounded-full transition {hideFurigana
+                            ? 'bg-sage'
+                            : 'bg-navy/20'}"
+                    >
+                        <span
+                            class="absolute h-4 w-4 rounded-full bg-white shadow transition-all {hideFurigana
+                                ? 'left-4'
+                                : 'left-0.5'}"
+                        ></span>
+                    </span>
+                    Sembunyikan Furigana
+                    <span class="font-jp text-steel"
+                        >({hideFurigana ? "なし" : "あり"})</span
+                    >
+                </button>
+            </div>
             {#if autoHideKanji}
                 <p class="text-[11px] text-navy/50">
                     Soal mengandung tanggal/angka, kanji otomatis
@@ -473,7 +533,7 @@
                     {#if current.dir === "jp-id"}
                         <Furigana
                             kanji={current.word.kanji}
-                            kana={current.word.furigana}
+                            kana={hideReading ? "" : current.word.furigana}
                             hideKanji={effectiveHideKanji}
                             className="font-jp text-5xl font-bold text-cream sm:text-6xl"
                         />
@@ -520,7 +580,7 @@
                             {:else}
                                 <Furigana
                                     kanji={option.kanji}
-                                    kana={option.furigana}
+                                    kana={hideReading ? "" : option.furigana}
                                     hideKanji={effectiveHideKanji}
                                     className="font-jp text-lg font-semibold text-ink"
                                 />

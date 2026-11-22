@@ -31,7 +31,11 @@
 ### 1.2 Halaman tebak kotoba
 
 - pada halaman ini berikan toggle untuk hide kanji sehingga
-  hanya memunculkan furigana saja.
+  hanya memunculkan furigana saja. (default = off)
+- toggle hide furigana (default = on)
+- ke 2 Status toggle (ON atau OFF) tetap
+  berlaku/diingat saat berpindah soal, melakukan refresh halaman,
+  atau berpindah menu/sesi sampai pengguna mengubah toggle itu sendiri secara manual.
 - setiap pertanyaan yang berupa tanggal/mengandung angka, otomatis sembunyikan kanjinya
 - toggle sembunyikan kanji tampil sepanjang pertanyaan, state tidak berubah sampai diubah secara manual
 - opsi memilih jumlah pertanyaan perbatch tebak-tebakan
