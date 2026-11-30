@@ -11089,5 +11089,1559 @@
     ],
     "buku": "basic kanji",
     "lesson": "21"
+  },
+  {
+    "id": "knj-554",
+    "kanji": "政府",
+    "furigana": "せいふ",
+    "terjemahan": [
+      "Pemerintah"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c政府:せいふ\u003eはどんな\u003c政策:せいさく\u003eをしていますか。",
+        "arti_pertanyaan": "Pemerintah sedang menjalankan kebijakan apa?",
+        "jawaban": "\u003c政府:せいふ\u003eは\u003c新:あたら\u003eしい\u003c法律:ほうりつ\u003eを\u003c作:つく\u003eっています。",
+        "arti_jawaban": "Pemerintah sedang membuat undang-undang baru."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-555",
+    "kanji": "直します",
+    "furigana": "なおします",
+    "terjemahan": [
+      "Memperbaiki",
+      "Membetulkan (Transitif)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "この\u003c壊:こわ\u003eれた\u003c時計:とけい\u003eを\u003c直:なお\u003eしますか。",
+        "arti_pertanyaan": "Apakah kamu akan memperbaiki jam yang rusak ini?",
+        "jawaban": "はい、\u003c今日:きょう\u003e\u003c直:なお\u003eします。",
+        "arti_jawaban": "Ya, saya akan memperbaikinya hari ini."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-556",
+    "kanji": "直ります",
+    "furigana": "なおります",
+    "terjemahan": [
+      "Sembuh",
+      "Membaik",
+      "Terbaiki (Intransitif)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c故障:こしょう\u003eした\u003c車:くるま\u003eはもう\u003c直:なお\u003eりましたか。",
+        "arti_pertanyaan": "Apakah mobil yang rusak sudah diperbaiki?",
+        "jawaban": "はい、もう\u003c直:なお\u003eりました。",
+        "arti_jawaban": "Ya, sudah diperbaiki."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-557",
+    "kanji": "経済",
+    "furigana": "けいざい",
+    "terjemahan": [
+      "Ekonomi"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c日本:にほん\u003eの\u003c経済:けいざい\u003eについて\u003c研究:けんきゅう\u003eしていますか。",
+        "arti_pertanyaan": "Apakah kamu meneliti tentang ekonomi Jepang?",
+        "jawaban": "はい、\u003c経済:けいざい\u003eはとても\u003c難:むずか\u003eしいです。",
+        "arti_jawaban": "Ya, ekonomi sangat sulit."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-558",
+    "kanji": "歴史",
+    "furigana": "れきし",
+    "terjemahan": [
+      "Sejarah"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c好:す\u003eきな\u003c歴史:れきし\u003eの\u003c時代:じだい\u003eはいつですか。",
+        "arti_pertanyaan": "Zaman sejarah apa yang kamu suka?",
+        "jawaban": "\u003c江戸時代:えどじだい\u003eの\u003c歴史:れきし\u003eが\u003c好:す\u003eきです。",
+        "arti_jawaban": "Saya suka sejarah zaman Edo."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-559",
+    "kanji": "学歴",
+    "furigana": "がくれき",
+    "terjemahan": [
+      "Latar belakang pendidikan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c会社:かいしゃ\u003eで\u003c学歴:がくれき\u003eを\u003c聞:き\u003eかれましたか。",
+        "arti_pertanyaan": "Apakah di perusahaan kamu ditanya latar belakang pendidikan?",
+        "jawaban": "はい、\u003c大学:だいがく\u003eの\u003c学歴:がくれき\u003eを\u003c書:か\u003eきました。",
+        "arti_jawaban": "Ya, saya menulis latar belakang pendidikan universitas."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-560",
+    "kanji": "履歴書",
+    "furigana": "りれきしょ",
+    "terjemahan": [
+      "Daftar riwayat hidup (CV / Resume)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c履歴書:りれきしょ\u003eに\u003c写真:しゃしん\u003eを\u003c貼:は\u003eりましたか。",
+        "arti_pertanyaan": "Apakah kamu sudah menempel foto di CV?",
+        "jawaban": "はい、\u003c履歴書:りれきしょ\u003eを\u003c送:おく\u003eりました。",
+        "arti_jawaban": "Ya, saya sudah mengirim CV."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-561",
+    "kanji": "日本史",
+    "furigana": "にほんし",
+    "terjemahan": [
+      "Sejarah Jepang"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c日本史:にほんし\u003eの\u003c授業:じゅぎょう\u003eは\u003c面白:おもしろ\u003eいですか。",
+        "arti_pertanyaan": "Apakah pelajaran sejarah Jepang menarik?",
+        "jawaban": "はい、\u003c日本史:にほんし\u003eが\u003c一番:いちばん\u003e\u003c好:す\u003eきです。",
+        "arti_jawaban": "Ya, sejarah Jepang paling saya suka."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-562",
+    "kanji": "育てます",
+    "furigana": "そだてます",
+    "terjemahan": [
+      "Membesarkan",
+      "Mengasuh",
+      "Mendidik"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c誰:だれ\u003eが\u003c子:こ\u003eどもを\u003c育:そだ\u003eてますか。",
+        "arti_pertanyaan": "Siapa yang membesarkan anak?",
+        "jawaban": "\u003c母:はは\u003eが\u003c一人:ひとり\u003eで\u003c育:そだ\u003eてます。",
+        "arti_jawaban": "Ibu membesarkannya sendirian."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-563",
+    "kanji": "教育",
+    "furigana": "きょういく",
+    "terjemahan": [
+      "Pendidikan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c子:こ\u003eどもの\u003c教育:きょういく\u003eについて\u003c考:かんが\u003eえていますか。",
+        "arti_pertanyaan": "Apakah kamu memikirkan tentang pendidikan anak?",
+        "jawaban": "はい、\u003c教育:きょういく\u003eはとても\u003c大切:たいせつ\u003eです。",
+        "arti_jawaban": "Ya, pendidikan sangat penting."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-564",
+    "kanji": "体育",
+    "furigana": "たいいく",
+    "terjemahan": [
+      "Olahraga (Pendidikan Jasmani)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c体育:たいいく\u003eの\u003c授業:じゅぎょう\u003eは\u003c好:す\u003eきですか。",
+        "arti_pertanyaan": "Apakah kamu suka pelajaran olahraga?",
+        "jawaban": "はい、\u003c体育:たいいく\u003eでサッカーをします。",
+        "arti_jawaban": "Ya, di olahraga kami bermain sepak bola."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-565",
+    "kanji": "文化",
+    "furigana": "ぶんか",
+    "terjemahan": [
+      "Budaya"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c日本:にほん\u003eの\u003c文化:ぶんか\u003eに\u003c興味:きょうみ\u003eがありますか。",
+        "arti_pertanyaan": "Apakah kamu tertarik dengan budaya Jepang?",
+        "jawaban": "はい、\u003c日本:にほん\u003eの\u003c文化:ぶんか\u003eを\u003c勉強:べんきょう\u003eしています。",
+        "arti_jawaban": "Ya, saya belajar budaya Jepang."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-566",
+    "kanji": "理由",
+    "furigana": "りゆう",
+    "terjemahan": [
+      "Alasan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c遅刻:ちこく\u003eした\u003c理由:りゆう\u003eは\u003c何:なん\u003eですか。",
+        "arti_pertanyaan": "Apa alasan kamu terlambat?",
+        "jawaban": "\u003c電車:でんしゃ\u003eが\u003c遅:おく\u003eれたのが\u003c理由:りゆう\u003eです。",
+        "arti_jawaban": "Alasannya karena kereta terlambat."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-567",
+    "kanji": "料理",
+    "furigana": "りょうり",
+    "terjemahan": [
+      "Masakan",
+      "Memasak"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c日本料理:にほんりょうり\u003eを\u003c作:つく\u003eるのが\u003c好:す\u003eきですか。",
+        "arti_pertanyaan": "Apakah kamu suka memasak masakan Jepang?",
+        "jawaban": "はい、\u003c毎日:まいにち\u003e\u003c料理:りょうり\u003eをします。",
+        "arti_jawaban": "Ya, saya memasak setiap hari."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-568",
+    "kanji": "科学",
+    "furigana": "かがく",
+    "terjemahan": [
+      "Ilmu pengetahuan (Sains)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c科学:かがく\u003eの\u003c勉強:べんきょう\u003eは\u003c楽:たの\u003eしいですか。",
+        "arti_pertanyaan": "Apakah belajar sains menyenangkan?",
+        "jawaban": "はい、\u003c科学:かがく\u003eが\u003c好:す\u003eきです。",
+        "arti_jawaban": "Ya, saya suka sains."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-569",
+    "kanji": "教科書",
+    "furigana": "きょうかしょ",
+    "terjemahan": [
+      "Buku pelajaran",
+      "Buku cetak"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c教科書:きょうかしょ\u003eを\u003c持:も\u003eってきましたか。",
+        "arti_pertanyaan": "Apakah kamu membawa buku pelajaran?",
+        "jawaban": "いいえ、\u003c教科書:きょうかしょ\u003eを\u003c忘:わす\u003eれました。",
+        "arti_jawaban": "Tidak, saya lupa buku pelajaran."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-570",
+    "kanji": "数",
+    "furigana": "かず",
+    "terjemahan": [
+      "Angka",
+      "Jumlah"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c参加者:さんかしゃ\u003eの\u003c数:かず\u003eはいくつですか。",
+        "arti_pertanyaan": "Berapa jumlah peserta?",
+        "jawaban": "\u003c数:かず\u003eは\u003c三十人:さんじゅうにん\u003eです。",
+        "arti_jawaban": "Jumlahnya tiga puluh orang."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-571",
+    "kanji": "数えます",
+    "furigana": "かぞえます",
+    "terjemahan": [
+      "Menghitung"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003cお金:かね\u003eを\u003c数:かぞ\u003eえますか。",
+        "arti_pertanyaan": "Apakah kamu menghitung uang?",
+        "jawaban": "はい、\u003c今:いま\u003e\u003c数:かぞ\u003eえます。",
+        "arti_jawaban": "Ya, sekarang saya hitung."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-572",
+    "kanji": "数人",
+    "furigana": "すうにん",
+    "terjemahan": [
+      "Beberapa orang"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c教室:きょうしつ\u003eに\u003c学生:がくせい\u003eがいますか。",
+        "arti_pertanyaan": "Apakah ada siswa di kelas?",
+        "jawaban": "はい、\u003c数人:すうにん\u003eいます。",
+        "arti_jawaban": "Ya, ada beberapa orang."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-573",
+    "kanji": "数学",
+    "furigana": "すうがく",
+    "terjemahan": [
+      "Matematika"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c数学:すうがく\u003eのテストは\u003c難:むずか\u003eしかったですか。",
+        "arti_pertanyaan": "Apakah ujian matematika sulit?",
+        "jawaban": "はい、\u003c数学:すうがく\u003eはとても\u003c難:むずか\u003eしいです。",
+        "arti_jawaban": "Ya, matematika sangat sulit."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-574",
+    "kanji": "医学",
+    "furigana": "いがく",
+    "terjemahan": [
+      "Ilmu kedokteran"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c医学:いがく\u003eを\u003c勉強:べんきょう\u003eしていますか。",
+        "arti_pertanyaan": "Apakah kamu belajar ilmu kedokteran?",
+        "jawaban": "はい、\u003c医学:いがく\u003eの\u003c学生:がくせい\u003eです。",
+        "arti_jawaban": "Ya, saya mahasiswa kedokteran."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-575",
+    "kanji": "医者",
+    "furigana": "いしゃ",
+    "terjemahan": [
+      "Dokter"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c将来:しょうらい\u003e、\u003c医者:いしゃ\u003eになりたいですか。",
+        "arti_pertanyaan": "Apakah kamu ingin menjadi dokter di masa depan?",
+        "jawaban": "はい、\u003c私:わたし\u003eは\u003c医者:いしゃ\u003eになりたいです。",
+        "arti_jawaban": "Ya, saya ingin menjadi dokter."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "22"
+  },
+  {
+    "id": "knj-576",
+    "kanji": "映画",
+    "furigana": "えいが",
+    "terjemahan": [
+      "Film",
+      "Bioskop"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c映画:えいが\u003eが\u003c好:す\u003eきですか。",
+        "arti_pertanyaan": "Apakah kamu suka film?",
+        "jawaban": "はい、とても\u003c好:す\u003eきです。\u003c週末:しゅうまつ\u003eによく\u003c映画:えいが\u003eを\u003c見:み\u003eます。",
+        "arti_jawaban": "Ya, saya sangat suka. Saya sering menonton film di akhir pekan."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-577",
+    "kanji": "画家",
+    "furigana": "がか",
+    "terjemahan": [
+      "Pelukis"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "あの\u003c人:ひと\u003eは\u003c誰:だれ\u003eですか。",
+        "arti_pertanyaan": "Orang itu siapa?",
+        "jawaban": "あの\u003c人:ひと\u003eは\u003c有名:ゆうめい\u003eな\u003c画家:がか\u003eです。",
+        "arti_jawaban": "Orang itu adalah pelukis terkenal."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-578",
+    "kanji": "画面",
+    "furigana": "がめん",
+    "terjemahan": [
+      "Layar (HP/TV/Monitor)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c画面:がめん\u003eが\u003c暗:くら\u003eいですね。",
+        "arti_pertanyaan": "Layarnya gelap ya.",
+        "jawaban": "はい、\u003c明:あか\u003eるくしましょう。",
+        "arti_jawaban": "Ya, mari kita buat lebih terang."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-579",
+    "kanji": "写ります",
+    "furigana": "うつります",
+    "terjemahan": [
+      "Terpotret",
+      "Tercermin",
+      "Tertangkap kamera"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c写真:しゃしん\u003eを\u003c撮:と\u003eってもいいですか。",
+        "arti_pertanyaan": "Bolehkah saya mengambil foto?",
+        "jawaban": "はい、いいですよ。ここに\u003c立:た\u003eつとよく\u003c写:うつ\u003eります。",
+        "arti_jawaban": "Ya, boleh. Kalau berdiri di sini akan terfoto dengan bagus."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-580",
+    "kanji": "写真",
+    "furigana": "しゃしん",
+    "terjemahan": [
+      "Foto"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "この\u003c写真:しゃしん\u003eは\u003c誰:だれ\u003eですか。",
+        "arti_pertanyaan": "Foto ini siapa?",
+        "jawaban": "これは\u003c家族:かぞく\u003eの\u003c写真:しゃしん\u003eです。",
+        "arti_jawaban": "Ini adalah foto keluarga."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-581",
+    "kanji": "真っ白",
+    "furigana": "まっしろ",
+    "terjemahan": [
+      "Putih bersih",
+      "Putih pekat",
+      "Sangat putih"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c外:そと\u003eは\u003c雪:ゆき\u003eで\u003c真:ま\u003eっ\u003c白:しろ\u003eですね。",
+        "arti_pertanyaan": "Di luar tertutup salju dan sangat putih ya.",
+        "jawaban": "ええ、とてもきれいですね。",
+        "arti_jawaban": "Ya, indah sekali ya."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-582",
+    "kanji": "音",
+    "furigana": "おと",
+    "terjemahan": [
+      "Suara (benda, alam, mesin)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c変:へん\u003eな\u003c音:おと\u003eが\u003c聞:き\u003eこえますね。",
+        "arti_pertanyaan": "Terdengar suara aneh ya.",
+        "jawaban": "ええ、\u003c機械:きかい\u003eの\u003c音:おと\u003eかもしれません。",
+        "arti_jawaban": "Ya, mungkin itu suara mesin."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-583",
+    "kanji": "楽しい",
+    "furigana": "たのしい",
+    "terjemahan": [
+      "Menyenangkan",
+      "Seru"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "パーティーは\u003c楽:たの\u003eしかったですか。",
+        "arti_pertanyaan": "Apakah pestanya menyenangkan?",
+        "jawaban": "はい、とても\u003c楽:たの\u003eしかったです。",
+        "arti_jawaban": "Ya, sangat menyenangkan."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-584",
+    "kanji": "音楽",
+    "furigana": "おんがく",
+    "terjemahan": [
+      "Musik"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "どんな\u003c音楽:おんがく\u003eが\u003c好:す\u003eきですか。",
+        "arti_pertanyaan": "Kamu suka musik apa?",
+        "jawaban": "\u003c静:しず\u003eかな\u003c音楽:おんがく\u003eが\u003c好:す\u003eきです。",
+        "arti_jawaban": "Saya suka musik yang tenang."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-585",
+    "kanji": "料理",
+    "furigana": "りょうり",
+    "terjemahan": [
+      "Masakan",
+      "Memasak"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c料理:りょうり\u003eができますか。",
+        "arti_pertanyaan": "Apakah kamu bisa memasak?",
+        "jawaban": "はい、\u003c少:すこ\u003eしできます。\u003c母:はは\u003eの\u003c料理:りょうり\u003eが\u003c大好:だいす\u003eきです。",
+        "arti_jawaban": "Ya, sedikit bisa. Saya sangat suka masakan ibu."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-586",
+    "kanji": "料金",
+    "furigana": "りょうきん",
+    "terjemahan": [
+      "Biaya",
+      "Tarif",
+      "Ongkos"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "この\u003c部屋:へや\u003eの\u003c料金:りょうきん\u003eはいくらですか。",
+        "arti_pertanyaan": "Berapa biaya kamar ini?",
+        "jawaban": "\u003c一泊:いっぱく\u003e\u003c五千円:ごせんえん\u003eです。",
+        "arti_jawaban": "Satu malam lima ribu yen."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-587",
+    "kanji": "材料",
+    "furigana": "ざいりょう",
+    "terjemahan": [
+      "Bahan (makanan/bangunan)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "この\u003c料理:りょうり\u003eの\u003c材料:ざいりょう\u003eは\u003c何:なん\u003eですか。",
+        "arti_pertanyaan": "Apa bahan masakan ini?",
+        "jawaban": "\u003c肉:にく\u003eと\u003c野菜:やさい\u003eと\u003c卵:たまご\u003eです。",
+        "arti_jawaban": "Daging, sayur, dan telur."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-588",
+    "kanji": "組み合わせます",
+    "furigana": "くみあわせます",
+    "terjemahan": [
+      "Menggabungkan",
+      "Menyusun",
+      "Mengombinasikan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "この\u003c色:いろ\u003eとこの\u003c色:いろ\u003eを\u003c組:く\u003eみ\u003c合:あ\u003eわせますか。",
+        "arti_pertanyaan": "Apakah warna ini dan warna ini digabungkan?",
+        "jawaban": "はい、その\u003c二:ふた\u003eつの\u003c色:いろ\u003eを\u003c組:く\u003eみ\u003c合:あ\u003eわせてください。",
+        "arti_jawaban": "Ya, tolong gabungkan kedua warna itu."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-589",
+    "kanji": "～組",
+    "furigana": "～くみ / ～ぐみ",
+    "terjemahan": [
+      "Kelompok",
+      "Grup",
+      "Kelas (misal: 1-gumi)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "あなたは\u003c何組:なんぐみ\u003eですか。",
+        "arti_pertanyaan": "Kamu kelas berapa?",
+        "jawaban": "私は\u003c二組:にくみ\u003eです。",
+        "arti_jawaban": "Saya kelas dua."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-590",
+    "kanji": "番組",
+    "furigana": "ばんぐみ",
+    "terjemahan": [
+      "Acara (TV atau Radio)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c昨日:きのう\u003eの\u003c番組:ばんぐみ\u003eを\u003c見:み\u003eましたか。",
+        "arti_pertanyaan": "Apakah kamu menonton acara kemarin?",
+        "jawaban": "いいえ、\u003c見:み\u003eませんでした。どんな\u003c番組:ばんぐみ\u003eでしたか。",
+        "arti_jawaban": "Tidak, saya tidak menonton. Acaranya seperti apa?"
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-591",
+    "kanji": "思います",
+    "furigana": "おもいます",
+    "terjemahan": [
+      "Berpikir",
+      "Berpendapat",
+      "Merasa"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "どう\u003c思:おも\u003eいますか。",
+        "arti_pertanyaan": "Bagaimana menurutmu?",
+        "jawaban": "私はいいと\u003c思:おも\u003eいます。",
+        "arti_jawaban": "Saya rasa itu bagus."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-592",
+    "kanji": "思い出",
+    "furigana": "おもいで",
+    "terjemahan": [
+      "Kenangan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c子供:こども\u003eの\u003c思:おも\u003eい\u003c出:で\u003eは\u003c何:なん\u003eですか。",
+        "arti_pertanyaan": "Apa kenangan masa kecilmu?",
+        "jawaban": "\u003c家族:かぞく\u003eと\u003c旅行:りょこう\u003eした\u003c思:おも\u003eい\u003c出:で\u003eです。",
+        "arti_jawaban": "Kenangan saat pergi berwisata bersama keluarga."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-593",
+    "kanji": "思い出し",
+    "furigana": "おもいだします",
+    "terjemahan": [
+      "Mengingat kembali",
+      "Teringat"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c名前:なまえ\u003eを\u003c思:おも\u003eい\u003c出:だ\u003eしましたか。",
+        "arti_pertanyaan": "Apakah kamu sudah ingat namanya?",
+        "jawaban": "はい、\u003c今:いま\u003e\u003c思:おも\u003eい\u003c出:だ\u003eしました。",
+        "arti_jawaban": "Ya, saya baru saja ingat."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-594",
+    "kanji": "色",
+    "furigana": "いろ",
+    "terjemahan": [
+      "Warna"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c好:す\u003eきな\u003c色:いろ\u003eは\u003c何:なん\u003eですか。",
+        "arti_pertanyaan": "Apa warna kesukaanmu?",
+        "jawaban": "\u003c青:あお\u003eが\u003c好:す\u003eきです。",
+        "arti_jawaban": "Saya suka warna biru."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-595",
+    "kanji": "白",
+    "furigana": "しろ",
+    "terjemahan": [
+      "Putih"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "このシャツは\u003c白:しろ\u003eですか。",
+        "arti_pertanyaan": "Apakah kemeja ini putih?",
+        "jawaban": "はい、\u003c真:ま\u003eっ\u003c白:しろ\u003eです。",
+        "arti_jawaban": "Ya, putih bersih."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-596",
+    "kanji": "黒",
+    "furigana": "くろ",
+    "terjemahan": [
+      "Hitam"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c黒:くろ\u003eいかばんはありますか。",
+        "arti_pertanyaan": "Apakah ada tas hitam?",
+        "jawaban": "はい、あの\u003c黒:くろ\u003eいかばんがあります。",
+        "arti_jawaban": "Ya, ada tas hitam di sana."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-597",
+    "kanji": "赤",
+    "furigana": "あか",
+    "terjemahan": [
+      "Merah"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "あの\u003c赤:あか\u003eい\u003c花:はな\u003eは\u003c何:なん\u003eですか。",
+        "arti_pertanyaan": "Bunga merah itu apa?",
+        "jawaban": "あれはバラです。",
+        "arti_jawaban": "Itu adalah bunga mawar."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "23"
+  },
+  {
+    "id": "knj-598",
+    "kanji": "起きます",
+    "furigana": "おきます",
+    "terjemahan": [
+      "Bangun tidur"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "毎朝\u003c何時:なんじ\u003eに\u003c起:お\u003eきますか。",
+        "arti_pertanyaan": "Setiap pagi jam berapa kamu bangun?",
+        "jawaban": "毎朝\u003c六時:ろくじ\u003eに\u003c起:お\u003eきます。",
+        "arti_jawaban": "Setiap pagi saya bangun jam enam."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-599",
+    "kanji": "起こします",
+    "furigana": "おこします",
+    "terjemahan": [
+      "Membangunkan (orang lain)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "明日\u003c私:わたし\u003eを\u003c七時:しちじ\u003eに\u003c起:お\u003eこしてください。",
+        "arti_pertanyaan": "Tolong bangunkan saya jam tujuh besok.",
+        "jawaban": "はい、\u003c七時:しちじ\u003eに\u003c起:お\u003eこします。",
+        "arti_jawaban": "Ya, saya akan bangunkan jam tujuh."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-600",
+    "kanji": "寝ます",
+    "furigana": "ねます",
+    "terjemahan": [
+      "Tidur"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "昨日\u003c何時:なんじ\u003eに\u003c寝:ね\u003eましたか。",
+        "arti_pertanyaan": "Kemarin jam berapa kamu tidur?",
+        "jawaban": "昨夜は\u003c十一時:じゅういちじ\u003eに\u003c寝:ね\u003eました。",
+        "arti_jawaban": "Tadi malam saya tidur jam sebelas."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-601",
+    "kanji": "遊びます",
+    "furigana": "あそびます",
+    "terjemahan": [
+      "Bermain"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "週末に\u003c何:なに\u003eをして\u003c遊:あそ\u003eびますか。",
+        "arti_pertanyaan": "Akhir pekan kamu bermain apa?",
+        "jawaban": "公園で\u003c友達:ともだち\u003eと\u003c遊:あそ\u003eびます。",
+        "arti_jawaban": "Saya bermain dengan teman di taman."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-602",
+    "kanji": "立ちます",
+    "furigana": "たちます",
+    "terjemahan": [
+      "Berdiri"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "ここに\u003c立:た\u003eってもいいですか。",
+        "arti_pertanyaan": "Bolehkah saya berdiri di sini?",
+        "jawaban": "はい、そこに\u003c立:た\u003eってください。",
+        "arti_jawaban": "Ya, silakan berdiri di situ."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-603",
+    "kanji": "座ります",
+    "furigana": "すわります",
+    "terjemahan": [
+      "Duduk"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "この\u003c椅子:いす\u003eに\u003c座:すわ\u003eってもいいですか。",
+        "arti_pertanyaan": "Bolehkah saya duduk di kursi ini?",
+        "jawaban": "どうぞ、\u003c座:すわ\u003eってください。",
+        "arti_jawaban": "Silakan duduk."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-604",
+    "kanji": "使います",
+    "furigana": "つかいます",
+    "terjemahan": [
+      "Menggunakan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "このペンを\u003c使:つか\u003eってもいいですか。",
+        "arti_pertanyaan": "Bolehkah saya menggunakan pena ini?",
+        "jawaban": "はい、\u003c使:つか\u003eってください。",
+        "arti_jawaban": "Ya, silakan pakai."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-605",
+    "kanji": "使用します",
+    "furigana": "しょうします",
+    "terjemahan": [
+      "Menggunakan",
+      "Penggunaan (Formal)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "この\u003c部屋:へや\u003eを\u003c使用:しょう\u003eしてもよろしいですか。",
+        "arti_pertanyaan": "Apakah boleh saya menggunakan ruangan ini?",
+        "jawaban": "はい、ご\u003c自由:じゆう\u003eに\u003c使用:しょう\u003eしてください。",
+        "arti_jawaban": "Ya, silakan gunakan dengan bebas."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-606",
+    "kanji": "始まります",
+    "furigana": "はじまります",
+    "terjemahan": [
+      "Dimulai (Sesuatu mulai sendiri)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c映画:えいが\u003eは\u003c何時:なんじ\u003eに\u003c始:はじ\u003eまりますか。",
+        "arti_pertanyaan": "Film mulai jam berapa?",
+        "jawaban": "\u003c七時:しちじ\u003eに\u003c始:はじ\u003eまります。",
+        "arti_jawaban": "Mulai jam tujuh."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-607",
+    "kanji": "始めます",
+    "furigana": "はじめます",
+    "terjemahan": [
+      "Memulai (Kita memulai sesuatu)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "いつ\u003c仕事:しごと\u003eを\u003c始:はじ\u003eめますか。",
+        "arti_pertanyaan": "Kapan kamu mulai bekerja?",
+        "jawaban": "\u003c九時:くじ\u003eに\u003c仕事:しごと\u003eを\u003c始:はじ\u003eめます。",
+        "arti_jawaban": "Saya mulai bekerja jam sembilan."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-608",
+    "kanji": "終わります",
+    "furigana": "おわります",
+    "terjemahan": [
+      "Berakhir",
+      "Selesai"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c授業:じゅぎょう\u003eは\u003c何時:なんじ\u003eに\u003c終:お\u003eわりますか。",
+        "arti_pertanyaan": "Pelajaran berakhir jam berapa?",
+        "jawaban": "\u003c三時:さんじ\u003eに\u003c終:お\u003eわります。",
+        "arti_jawaban": "Berakhir jam tiga."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-609",
+    "kanji": "終電",
+    "furigana": "しゅうでん",
+    "terjemahan": [
+      "Kereta terakhir"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c終電:しゅうでん\u003eは\u003c何時:なんじ\u003eですか。",
+        "arti_pertanyaan": "Kereta terakhir jam berapa?",
+        "jawaban": "\u003c終電:しゅうでん\u003eは\u003c十二時:じゅうにじ\u003eです。",
+        "arti_jawaban": "Kereta terakhir jam dua belas."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-610",
+    "kanji": "貸します",
+    "furigana": "かします",
+    "terjemahan": [
+      "Meminjamkan (ke orang lain)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "この\u003c本:ほん\u003eを\u003c貸:か\u003eしてくれませんか。",
+        "arti_pertanyaan": "Maukah kamu meminjamkan buku ini?",
+        "jawaban": "いいですよ、\u003c貸:か\u003eします。",
+        "arti_jawaban": "Boleh, saya pinjamkan."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-611",
+    "kanji": "借ります",
+    "furigana": "かります",
+    "terjemahan": [
+      "Meminjam (dari orang lain)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c図書館:としょかん\u003eで\u003c本:ほん\u003eを\u003c借:か\u003eりますか。",
+        "arti_pertanyaan": "Apakah kamu meminjam buku di perpustakaan?",
+        "jawaban": "はい、\u003c本:ほん\u003eを\u003c借:か\u003eります。",
+        "arti_jawaban": "Ya, saya meminjam buku."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-612",
+    "kanji": "返します",
+    "furigana": "かえします",
+    "terjemahan": [
+      "Mengembalikan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "明日までに\u003c本:ほん\u003eを\u003c返:かえ\u003eしますか。",
+        "arti_pertanyaan": "Apakah kamu mengembalikan buku besok?",
+        "jawaban": "はい、明日\u003c返:かえ\u003eします。",
+        "arti_jawaban": "Ya, besok saya kembalikan."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-613",
+    "kanji": "返事",
+    "furigana": "へんじ",
+    "terjemahan": [
+      "Balasan",
+      "Jawaban (pesan/panggilan)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "メールの\u003c返事:へんじ\u003eをしましたか。",
+        "arti_pertanyaan": "Apakah kamu sudah membalas email?",
+        "jawaban": "はい、すぐに\u003c返事:へんじ\u003eをしました。",
+        "arti_jawaban": "Ya, saya sudah langsung membalas."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-614",
+    "kanji": "送ります",
+    "furigana": "おくります",
+    "terjemahan": [
+      "Mengirim"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c荷物:にもつ\u003eを\u003c送:おく\u003eりますか。",
+        "arti_pertanyaan": "Apakah kamu mengirim paket?",
+        "jawaban": "はい、\u003c郵便局:ゆうびんきょく\u003eから\u003c送:おく\u003eります。",
+        "arti_jawaban": "Ya, saya kirim dari kantor pos."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "24"
+  },
+  {
+    "id": "knj-615",
+    "kanji": "結びます",
+    "furigana": "むすびます",
+    "terjemahan": [
+      "Mengikat",
+      "Menghubungkan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "このひもを\u003c結:むす\u003eびますか。",
+        "arti_pertanyaan": "Apakah kamu mengikat tali ini?",
+        "jawaban": "はい、ひもを\u003c結:むす\u003eびます。",
+        "arti_jawaban": "Ya, saya mengikat tali."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-616",
+    "kanji": "結婚",
+    "furigana": "けっこん",
+    "terjemahan": [
+      "Pernikahan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c結婚:けっこん\u003eはいつですか。",
+        "arti_pertanyaan": "Kapan pernikahannya?",
+        "jawaban": "\u003c来月:らいげつ\u003e\u003c結婚:けっこん\u003eします。",
+        "arti_jawaban": "Bulan depan saya menikah."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-617",
+    "kanji": "結果",
+    "furigana": "けっか",
+    "terjemahan": [
+      "Hasil",
+      "Akibat"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c試験:しけん\u003eの\u003c結果:けっか\u003eはどうでしたか。",
+        "arti_pertanyaan": "Bagaimana hasil ujiannya?",
+        "jawaban": "\u003c結果:けっか\u003eはよかったです。",
+        "arti_jawaban": "Hasilnya bagus."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-618",
+    "kanji": "婚約します",
+    "furigana": "こんやくします",
+    "terjemahan": [
+      "Bertunangan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c婚約:こんやく\u003eしましたか。",
+        "arti_pertanyaan": "Apakah kamu sudah bertunangan?",
+        "jawaban": "はい、\u003c去年:きょねん\u003e\u003c婚約:こんやく\u003eしました。",
+        "arti_jawaban": "Ya, saya bertunangan tahun lalu."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-619",
+    "kanji": "離れます",
+    "furigana": "はなれます",
+    "terjemahan": [
+      "Terpisah",
+      "Berjauhan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c家族:かぞく\u003eと\u003c離:はな\u003eれますか。",
+        "arti_pertanyaan": "Apakah kamu berjauhan dengan keluarga?",
+        "jawaban": "いいえ、\u003c家族:かぞく\u003eと\u003c離:はな\u003eれません。",
+        "arti_jawaban": "Tidak, saya tidak berjauhan dengan keluarga."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-620",
+    "kanji": "離婚します",
+    "furigana": "りこんします",
+    "terjemahan": [
+      "Bercerai"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c離婚:りこん\u003eしましたか。",
+        "arti_pertanyaan": "Apakah kamu bercerai?",
+        "jawaban": "いいえ、\u003c離婚:りこん\u003eしません。",
+        "arti_jawaban": "Tidak, saya tidak bercerai."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-621",
+    "kanji": "席",
+    "furigana": "せき",
+    "terjemahan": [
+      "Tempat duduk",
+      "Kursi"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c席:せき\u003eはどこですか。",
+        "arti_pertanyaan": "Di mana tempat duduknya?",
+        "jawaban": "\u003c席:せき\u003eはここです。",
+        "arti_jawaban": "Tempat duduknya di sini."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-622",
+    "kanji": "出席",
+    "furigana": "しゅっせき",
+    "terjemahan": [
+      "Hadir",
+      "Kehadiran"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "あした\u003c会議:かいぎ\u003eに\u003c出席:しゅっせき\u003eしますか。",
+        "arti_pertanyaan": "Apakah besok kamu hadir di rapat?",
+        "jawaban": "はい、\u003c出席:しゅっせき\u003eします。",
+        "arti_jawaban": "Ya, saya hadir."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-623",
+    "kanji": "欠席",
+    "furigana": "けっせき",
+    "terjemahan": [
+      "Absen",
+      "Tidak hadir"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "だれが\u003c欠席:けっせき\u003eしましたか。",
+        "arti_pertanyaan": "Siapa yang absen?",
+        "jawaban": "\u003c田中:たなか\u003eさんが\u003c欠席:けっせき\u003eしました。",
+        "arti_jawaban": "Tanaka-san absen."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-624",
+    "kanji": "予定",
+    "furigana": "よてい",
+    "terjemahan": [
+      "Rencana",
+      "Jadwal"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c週末:しゅうまつ\u003eの\u003c予定:よてい\u003eはなんですか。",
+        "arti_pertanyaan": "Apa rencana akhir pekanmu?",
+        "jawaban": "\u003c予定:よてい\u003eは\u003c買:か\u003eい\u003c物:もの\u003eです。",
+        "arti_jawaban": "Rencananya berbelanja."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-625",
+    "kanji": "予約",
+    "furigana": "よやく",
+    "terjemahan": [
+      "Reservasi",
+      "Janji temu",
+      "Booking"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "レストランを\u003c予約:よやく\u003eしましたか。",
+        "arti_pertanyaan": "Apakah kamu sudah mereservasi restoran?",
+        "jawaban": "はい、もう\u003c予約:よやく\u003eしました。",
+        "arti_jawaban": "Ya, sudah mereservasi."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-626",
+    "kanji": "定食",
+    "furigana": "ていしょく",
+    "terjemahan": [
+      "Paket makanan (Set menu)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c定食:ていしょく\u003eはいくらですか。",
+        "arti_pertanyaan": "Berapa harga paket makanannya?",
+        "jawaban": "\u003c定食:ていしょく\u003eは\u003c千円:せんえん\u003eです。",
+        "arti_jawaban": "Paket makanannya 1000 yen."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-627",
+    "kanji": "洋服",
+    "furigana": "ようふく",
+    "terjemahan": [
+      "Pakaian Barat (Baju biasa/modern)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c洋服:ようふく\u003eを\u003c買:か\u003eいましたか。",
+        "arti_pertanyaan": "Apakah kamu membeli pakaian Barat?",
+        "jawaban": "はい、\u003c洋服:ようふく\u003eを\u003c買:か\u003eいました。",
+        "arti_jawaban": "Ya, saya membeli pakaian Barat."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-628",
+    "kanji": "洋食",
+    "furigana": "ようしょく",
+    "terjemahan": [
+      "Makanan Barat"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c洋食:ようしょく\u003eが\u003c好:す\u003eきですか。",
+        "arti_pertanyaan": "Apakah kamu suka makanan Barat?",
+        "jawaban": "はい、\u003c洋食:ようしょく\u003eが\u003c好:す\u003eきです。",
+        "arti_jawaban": "Ya, saya suka makanan Barat."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-629",
+    "kanji": "式",
+    "furigana": "しき",
+    "terjemahan": [
+      "Upacara",
+      "Rumus"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c式:しき\u003eは\u003c何時:なんじ\u003eですか。",
+        "arti_pertanyaan": "Jam berapa upacaranya?",
+        "jawaban": "\u003c式:しき\u003eは\u003c十時:じゅうじ\u003eです。",
+        "arti_jawaban": "Upacaranya jam sepuluh."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-630",
+    "kanji": "結婚式",
+    "furigana": "けっこんしき",
+    "terjemahan": [
+      "Upacara pernikahan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c結婚式:けっこんしき\u003eに\u003c行:い\u003eきますか。",
+        "arti_pertanyaan": "Apakah kamu pergi ke upacara pernikahan?",
+        "jawaban": "はい、\u003c結婚式:けっこんしき\u003eに\u003c行:い\u003eきます。",
+        "arti_jawaban": "Ya, saya pergi ke upacara pernikahan."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-631",
+    "kanji": "公式",
+    "furigana": "こうしき",
+    "terjemahan": [
+      "Resmi",
+      "Formal",
+      "Rumus (Matematika)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "これは\u003c公式:こうしき\u003eの\u003c手紙:てがみ\u003eですか。",
+        "arti_pertanyaan": "Apakah ini surat resmi?",
+        "jawaban": "はい、\u003c公式:こうしき\u003eの\u003c手紙:てがみ\u003eです。",
+        "arti_jawaban": "Ya, ini surat resmi."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-632",
+    "kanji": "平和",
+    "furigana": "へいわ",
+    "terjemahan": [
+      "Perdamaian",
+      "Damai"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c平和:へいわ\u003eが\u003c大切:たいせつ\u003eですか。",
+        "arti_pertanyaan": "Apakah perdamaian itu penting?",
+        "jawaban": "はい、\u003c平和:へいわ\u003eがとても\u003c大切:たいせつ\u003eです。",
+        "arti_jawaban": "Ya, perdamaian sangat penting."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-633",
+    "kanji": "和食",
+    "furigana": "わしょく",
+    "terjemahan": [
+      "Makanan Jepang"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c和食:わしょく\u003eが\u003c好:す\u003eきですか。",
+        "arti_pertanyaan": "Apakah kamu suka makanan Jepang?",
+        "jawaban": "はい、\u003c和食:わしょく\u003eが\u003c大好:だいす\u003eきです。",
+        "arti_jawaban": "Ya, saya sangat suka makanan Jepang."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-634",
+    "kanji": "和服",
+    "furigana": "わふく",
+    "terjemahan": [
+      "Pakaian Jepang (Kimono/Yukata)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c和服:わふく\u003eを\u003c着:き\u003eますか。",
+        "arti_pertanyaan": "Apakah kamu memakai pakaian Jepang?",
+        "jawaban": "はい、\u003c祭:まつ\u003eりで\u003c和服:わふく\u003eを\u003c着:き\u003eます。",
+        "arti_jawaban": "Ya, saya memakai pakaian Jepang di festival."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-635",
+    "kanji": "和室",
+    "furigana": "わしつ",
+    "terjemahan": [
+      "Kamar gaya Jepang (Lantai Tatami)"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "この\u003c家:いえ\u003eに\u003c和室:わしつ\u003eがありますか。",
+        "arti_pertanyaan": "Apakah di rumah ini ada kamar gaya Jepang?",
+        "jawaban": "はい、\u003c和室:わしつ\u003eがあります。",
+        "arti_jawaban": "Ya, ada kamar gaya Jepang."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-636",
+    "kanji": "生活",
+    "furigana": "せいかつ",
+    "terjemahan": [
+      "Kehidupan sehari-hari",
+      "Gaya hidup"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "\u003c日本:にほん\u003eの\u003c生活:せいかつ\u003eはどうですか。",
+        "arti_pertanyaan": "Bagaimana kehidupan di Jepang?",
+        "jawaban": "\u003c日本:にほん\u003eの\u003c生活:せいかつ\u003eは\u003c楽:たの\u003eしいです。",
+        "arti_jawaban": "Kehidupan di Jepang menyenangkan."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
+  },
+  {
+    "id": "knj-637",
+    "kanji": "活動",
+    "furigana": "かつどう",
+    "terjemahan": [
+      "Aktivitas",
+      "Kegiatan"
+    ],
+    "contoh_percakapan": [
+      {
+        "pertanyaan": "どんな\u003c活動:かつどう\u003eをしていますか。",
+        "arti_pertanyaan": "Aktivitas apa yang kamu lakukan?",
+        "jawaban": "ボランティア\u003c活動:かつどう\u003eをしています。",
+        "arti_jawaban": "Saya melakukan aktivitas sukarela."
+      }
+    ],
+    "buku": "basic kanji",
+    "lesson": "25"
   }
 ]

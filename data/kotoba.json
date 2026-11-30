@@ -14314,7 +14314,7 @@
   },
   {
     "id": "ktb-793",
-    "kanji": "お諸王月",
+    "kanji": "お正月",
     "furigana": "おしょうがつ",
     "terjemahan": [
       "Tahun baru"
@@ -15003,7 +15003,7 @@
   {
     "id": "ktb-831",
     "kanji": "待ちます",
-    "furigana": "まちまｓう",
+    "furigana": "まちます",
     "terjemahan": [
       "Menunggu"
     ],
@@ -18640,8 +18640,8 @@
   },
   {
     "id": "ktb-1032",
-    "kanji": "おなががいたい",
-    "furigana": "おなががいたい",
+    "kanji": "おなかがいたい",
+    "furigana": "おなかがいたい",
     "terjemahan": [
       "Sakit perut"
     ],
@@ -25552,15 +25552,15 @@
   {
     "id": "ktb-1412",
     "kanji": "金属製台所用品",
-    "furigana": "きんぞくせいだいだいどころようひん",
+    "furigana": "きんぞくせいだいどころようひん",
     "terjemahan": [
       "Barang yang dipakai di dapur dan terbuat dari logam"
     ],
     "contoh_percakapan": [
       {
-        "pertanyaan": "\u003c金属製台所用品:きんぞくせいだいだいどころようひん\u003eはどこに\u003c出:だ\u003eしますか。",
+        "pertanyaan": "\u003c金属製台所用品:きんぞくせいだいどころようひん\u003eはどこに\u003c出:だ\u003eしますか。",
         "arti_pertanyaan": "Barang dapur dari logam dibuang di mana?",
-        "jawaban": "\u003c金属製台所用品:きんぞくせいだいだいどころようひん\u003eは\u003c不燃:ふねん\u003eごみです。",
+        "jawaban": "\u003c金属製台所用品:きんぞくせいだいどころようひん\u003eは\u003c不燃:ふねん\u003eごみです。",
         "arti_jawaban": "Barang dapur dari logam termasuk sampah yang tidak dapat dibakar."
       }
     ],
@@ -42095,7 +42095,7 @@
   {
     "id": "ktb-2321",
     "kanji": "平方",
-    "furigana": "へいほうセンチメートル",
+    "furigana": "へいほう",
     "terjemahan": [
       "Sentimeter persegi"
     ],
@@ -42239,7 +42239,7 @@
   {
     "id": "ktb-2329",
     "kanji": "立方",
-    "furigana": "りっぽうセンチメートル",
+    "furigana": "りっぽう",
     "terjemahan": [
       "Sentimeter kubik"
     ],

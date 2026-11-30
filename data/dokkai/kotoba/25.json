@@ -1,8 +1,14 @@
 [
   {
     "lesson": "25",
-    "judul": "人の一生",
-    "paragraf": "<:わたし:saya><:は:partikel topik><考えます:かんがえます:berpikir>。<電車:でんしゃ:kereta listrik><:が:partikel subjek><着きます:つきます:tiba>。<年:とし:tahun><:を:partikel objek><取ります:とります:berusia>。<お金:おかね:uang><:が:partikel subjek><足ります:たります:cukup>。<田舎:いなか:desa><:に:partikel penanda tujuan/waktu/tempat><住み:すみ:tinggal><:ます:akhiran sopan>。<チャンス:チャンス:kesempatan><:と:partikel dan/dengan><億:おく:ratus juta>。<:もし:kalau>、<意味:いみ:arti>。\n\n<転勤:てんきん:pindah kerja><:と:partikel dan/dengan><こと:こと:hal><:と:partikel dan/dengan><暇な:ひまな:senggang>。<いろいろお世話になりました:いろいろおせわになりました:terima kasih banyak>。<頑張ります:がんばります:berusaha>。<どうぞお元気で:どうぞおげんきで:semoga sehat>。\n\n<人の一生:ひとのいっしょう:seumur hidup><:と:partikel dan/dengan><青年:せいねん:remaja><:と:partikel dan/dengan><中年:ちゅうねん:setengah baya><:と:partikel dan/dengan><老人:ろうじん:orang tua><:と:partikel dan/dengan><保育園:ほいくえん:playgroup><:と:partikel dan/dengan><幼稚園:ようちえん:TK><:と:partikel dan/dengan><短大:たんだい:akademi><:と:partikel dan/dengan><専門学校:せんもんがっこう:sekolah kejuruan>。<就職します:しゅうしょくします:mendapat pekerjaan>。<離婚します:りこんします:bercerai>。<再婚します:さいこんします:menikah lagi>。",
-    "terjemahan": "Saya berpikir. Kereta tiba. Saya bertambah usia. Uangnya cukup. Saya tinggal di desa. Kesempatan dan ratus juta. Kalau, arti.\n\nPindah kerja, hal, dan waktu senggang. Terima kasih banyak atas bantuannya. Saya akan berusaha. Semoga sehat selalu.\n\nSeumur hidup manusia, remaja, setengah baya, orang tua, playgroup, TK, akademi, dan sekolah kejuruan. Saya mendapat pekerjaan. Saya bercerai. Saya menikah lagi."
+    "judul": "人の一生 1",
+    "paragraf": "<人の一生:ひとのいっしょう:Seumur hidup manusia>を<考えます:かんがえます:Memikirkan>。<青年:せいねん:Remaja>と<中年:ちゅうねん:Setengah baya>と<老人:ろうじん:Orang tua>が<:います:Ada>。<保育園:ほいくえん:Playgroup>と<幼稚園:ようちえん:TK>と<短大:たんだい:Akademi>と<専門学校:せんもんがっこう:Sekolah kejuruan>が<:あります:Ada>。\n\n<就職します:しゅうしょくします:Mendapat pekerjaan>。<転勤:てんきん:Pindah kerja>をします。<離婚します:りこんします:Bercerai>。<再婚します:さいこんします:Menikah lagi>。<田舎:いなか:Desa>に<住みます:すみます:Tinggal>。",
+    "terjemahan": "Saya memikirkan seumur hidup manusia. Ada remaja, setengah baya, dan orang tua. Ada playgroup, TK, akademi, dan sekolah kejuruan.\n\nSaya mendapat pekerjaan. Saya pindah kerja. Saya bercerai. Saya menikah lagi. Saya tinggal di desa."
+  },
+  {
+    "lesson": "25",
+    "judul": "人の一生 2",
+    "paragraf": "<電車:でんしゃ:Kereta>が<着きます:つきます:Tiba>。<:とし:Tahun>を<取ります:とります:Berusia>。<お金:おかね:Uang>が<足ります:たります:Cukup>。<:チャンス:Kesempatan>と<億:おく:Ratus juta>。<:もし:Kalau>、<意味:いみ:Arti>。<:こと:Hal>。<暇な:ひまな:Senggang>です。\n\n<いろいろお世話になりました:いろいろおせわいなりました:Terima kasih banyak>。<頑張ります:がんばります:Berusaha>。<どうぞお元気で:どうぞおげんきで:Semoga sehat selalu>。",
+    "terjemahan": "Kereta tiba. Saya berusia. Uangnya cukup. Kesempatan dan ratus juta. Kalau, arti. Hal. Waktu senggang.\n\nTerima kasih banyak atas bantuannya. Saya akan berusaha. Semoga sehat selalu."
   }
 ]

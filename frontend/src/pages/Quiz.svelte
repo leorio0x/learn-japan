@@ -6,7 +6,7 @@
         uniqueSortedLessons,
         normalizeAnswer,
         isDateWord,
-        neighborItems,
+        distractorItems,
     } from "../lib/quiz.js";
     import Furigana from "../components/Furigana.svelte";
 
@@ -39,6 +39,7 @@
     let phase = $state("setup");
     let direction = $state("random");
     let answerType = $state("choice");
+    let instantCorrection = $state(true);
     let selectedLessons = $state([]);
     let rangeInput = $state("");
     let rangeError = $state("");
@@ -48,8 +49,6 @@
 
     let questions = $state([]);
     let index = $state(0);
-    let correctCount = $state(0);
-    let results = $state([]);
 
     let selectedId = $state(null);
     let essayAnswer = $state("");
@@ -86,8 +85,19 @@
     const effectiveHideKanji = $derived(hideKanji || autoHideKanji);
     const hideReading = $derived(hideFurigana && !effectiveHideKanji);
     const total = $derived(questions.length);
+    const answeredCount = $derived(
+        questions.filter((q) => q.answered).length,
+    );
+    const correctCount = $derived(
+        questions.filter((q) => q.answered && q.correct).length,
+    );
     const accuracy = $derived(
         total ? Math.round((correctCount / total) * 100) : 0,
+    );
+    const skippedIndexes = $derived(
+        questions
+            .map((q, i) => (!q.answered && q.skipped ? i : -1))
+            .filter((i) => i >= 0),
     );
 
     const directionOptions = [
@@ -208,10 +218,20 @@
                 : direction;
         let options = null;
         if (answerType === "choice") {
-            const distractors = neighborItems(word, words, 3);
+            const distractors = distractorItems(word, lessonPool(), 3);
             options = shuffle([word, ...distractors]);
         }
-        return { word, dir, options };
+        return {
+            word,
+            dir,
+            options,
+            answered: false,
+            skipped: false,
+            selectedId: null,
+            essayAnswer: "",
+            correct: false,
+            userAnswer: null,
+        };
     }
 
     function start() {
@@ -220,8 +240,6 @@
             batchSize === 0 ? pool.length : Math.min(batchSize, pool.length);
         questions = pool.slice(0, size).map(makeQuestion);
         index = 0;
-        correctCount = 0;
-        results = [];
         resetTransient();
         phase = questions.length ? "playing" : "setup";
     }
@@ -232,13 +250,29 @@
         answered = false;
     }
 
+    function loadCurrent() {
+        const q = current;
+        selectedId = q?.selectedId ?? null;
+        essayAnswer = q?.essayAnswer ?? "";
+        answered = q?.answered ?? false;
+    }
+
+    function goTo(target) {
+        if (target < 0 || target >= questions.length) return;
+        index = target;
+        loadCurrent();
+    }
+
     function record(ok, userAnswer) {
+        const q = current;
+        if (!q) return;
+        q.selectedId = selectedId;
+        q.essayAnswer = essayAnswer;
+        q.userAnswer = userAnswer;
+        q.correct = ok;
+        q.answered = true;
+        q.skipped = false;
         answered = true;
-        if (ok) correctCount += 1;
-        results = [
-            ...results,
-            { word: current.word, dir: current.dir, userAnswer, correct: ok },
-        ];
     }
 
     function choose(option) {
@@ -266,13 +300,30 @@
         );
     }
 
+    function firstUnanswered(fromIndex) {
+        const count = questions.length;
+        if (!count) return -1;
+        for (let step = 1; step <= count; step++) {
+            const candidate = (fromIndex + step) % count;
+            if (!questions[candidate].answered) return candidate;
+        }
+        return -1;
+    }
+
     function next() {
-        if (index + 1 >= questions.length) {
+        const target = firstUnanswered(index);
+        if (target === -1) {
             phase = "done";
             return;
         }
-        index += 1;
-        resetTransient();
+        goTo(target);
+    }
+
+    function skip() {
+        const q = current;
+        if (!q || q.answered) return;
+        q.skipped = true;
+        goTo(firstUnanswered(index));
     }
 
     function correctAnswerText(item) {
@@ -287,6 +338,9 @@
 
     function answerState(option) {
         if (!answered) return "idle";
+        if (!instantCorrection) {
+            return option.id === selectedId ? "chosen" : "idle";
+        }
         if (option.id === current.word.id) return "correct";
         if (option.id === selectedId) return "wrong";
         return "muted";
@@ -353,6 +407,35 @@
                         </button>
                     {/each}
                 </div>
+            </div>
+
+            <div>
+                <p class="label">Mode koreksi</p>
+                <div class="flex flex-wrap gap-2">
+                    <button
+                        type="button"
+                        class="rounded-full px-3.5 py-1.5 text-xs font-semibold transition sm:text-sm {instantCorrection
+                            ? 'bg-steel text-cream shadow-sm'
+                            : 'border border-steel/30 bg-white text-navy hover:bg-cream/60'}"
+                        onclick={() => (instantCorrection = true)}
+                    >
+                        Langsung Koreksi: ON
+                    </button>
+                    <button
+                        type="button"
+                        class="rounded-full px-3.5 py-1.5 text-xs font-semibold transition sm:text-sm {!instantCorrection
+                            ? 'bg-steel text-cream shadow-sm'
+                            : 'border border-steel/30 bg-white text-navy hover:bg-cream/60'}"
+                        onclick={() => (instantCorrection = false)}
+                    >
+                        Langsung Koreksi: OFF
+                    </button>
+                </div>
+                <p class="mt-1.5 text-xs text-navy/50">
+                    {instantCorrection
+                        ? "Betul/salah langsung ditampilkan setelah menjawab."
+                        : "Betul/salah ditampilkan sekaligus pada rekap di akhir batch."}
+                </p>
             </div>
 
             <div>
@@ -431,9 +514,12 @@
             >
                 <p class="text-sm text-navy/60">
                     {lessonPool().length} kotoba tersedia
+                    <span class="text-navy/40"
+                        >(dari {words.length} total)</span
+                    >
                     {#if selectedLessons.length}
                         <span class="text-navy/40"
-                            >(Lesson {lessonSummary})</span
+                            >&middot; Lesson {lessonSummary}</span
                         >
                     {/if}
                 </p>
@@ -450,13 +536,21 @@
                 class="mb-2 flex items-center justify-between text-sm font-semibold text-navy/70"
             >
                 <span>Soal {index + 1} / {total}</span>
-                <span>Skor: <span class="text-sage">{correctCount}</span></span>
+                {#if instantCorrection}
+                    <span
+                        >Skor: <span class="text-sage">{correctCount}</span></span
+                    >
+                {:else}
+                    <span
+                        >Dijawab: <span class="text-sage">{answeredCount}</span
+                        ></span
+                    >
+                {/if}
             </div>
             <div class="h-2 w-full overflow-hidden rounded-full bg-navy/10">
                 <div
                     class="h-full rounded-full bg-steel transition-all"
-                    style="width: {((index + (answered ? 1 : 0)) / total) *
-                        100}%"
+                    style="width: {(answeredCount / total) * 100}%"
                 ></div>
             </div>
         </div>
@@ -518,6 +612,35 @@
             {/if}
         </div>
 
+        <div
+            class="mb-3 flex flex-wrap items-center justify-between gap-2"
+        >
+            <div class="flex flex-wrap items-center gap-1.5">
+                {#if skippedIndexes.length}
+                    <span
+                        class="text-[11px] font-semibold uppercase tracking-wide text-navy/40"
+                        >Di-skip:</span
+                    >
+                    {#each skippedIndexes as i}
+                        <button
+                            type="button"
+                            class="rounded-full border border-amber-300 bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-800 transition hover:bg-amber-100"
+                            onclick={() => goTo(i)}
+                        >
+                            Soal {i + 1}
+                        </button>
+                    {/each}
+                {/if}
+            </div>
+            {#if !answered}
+                <button
+                    type="button"
+                    class="btn-ghost text-xs"
+                    onclick={skip}>Lewati soal</button
+                >
+            {/if}
+        </div>
+
         <div class="card overflow-hidden">
             <div class="bg-navy px-5 py-6 text-center sm:py-8">
                 <p
@@ -556,11 +679,13 @@
                             class="flex items-center gap-3 rounded-xl border px-4 py-3 text-left transition {state ===
                             'idle'
                                 ? 'border-steel/25 bg-white hover:border-steel hover:bg-cream/60'
-                                : state === 'correct'
-                                  ? 'border-sage bg-sage/15'
-                                  : state === 'wrong'
-                                    ? 'border-red-400 bg-red-500/10'
-                                    : 'border-transparent bg-white/50 opacity-60'}"
+                                : state === 'chosen'
+                                  ? 'border-steel bg-cream/70'
+                                  : state === 'correct'
+                                    ? 'border-sage bg-sage/15'
+                                    : state === 'wrong'
+                                      ? 'border-red-400 bg-red-500/10'
+                                      : 'border-transparent bg-white/50 opacity-60'}"
                             onclick={() => choose(option)}
                         >
                             <span
@@ -585,9 +710,9 @@
                                     className="font-jp text-lg font-semibold text-ink"
                                 />
                             {/if}
-                            {#if answered && option.id === current.word.id}
+                            {#if answered && instantCorrection && option.id === current.word.id}
                                 <span class="ml-auto text-sage">✓</span>
-                            {:else if answered && option.id === selectedId}
+                            {:else if answered && instantCorrection && option.id === selectedId}
                                 <span class="ml-auto text-red-500">✕</span>
                             {/if}
                         </button>
@@ -604,8 +729,8 @@
                         id="essay"
                         class="input {current.dir === 'id-jp'
                             ? 'font-jp'
-                            : ''} {answered
-                            ? results.at(-1)?.correct
+                            : ''} {answered && instantCorrection
+                            ? current.correct
                                 ? 'border-sage'
                                 : 'border-red-400'
                             : ''}"
@@ -628,27 +753,34 @@
             {/if}
 
             {#if answered}
-                {@const ok = results.at(-1)?.correct}
+                {@const ok = current.correct}
                 <div
                     class="flex flex-col gap-3 border-t border-navy/10 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-5"
                 >
-                    <p
-                        class="text-sm font-semibold {ok
-                            ? 'text-sage'
-                            : 'text-red-600'}"
-                    >
-                        {ok ? "Benar!" : "Kurang tepat"}
-                        <span class="ml-1 font-normal text-navy/70">
-                            Jawaban: <span
-                                class="font-jp font-semibold text-ink"
-                                >{correctAnswerText(current)}</span
-                            >
-                        </span>
-                    </p>
+                    {#if instantCorrection}
+                        <p
+                            class="text-sm font-semibold {ok
+                                ? 'text-sage'
+                                : 'text-red-600'}"
+                        >
+                            {ok ? "Benar!" : "Kurang tepat"}
+                            <span class="ml-1 font-normal text-navy/70">
+                                Jawaban: <span
+                                    class="font-jp font-semibold text-ink"
+                                    >{correctAnswerText(current)}</span
+                                >
+                            </span>
+                        </p>
+                    {:else}
+                        <p class="text-sm font-semibold text-navy/60">
+                            Jawaban tersimpan. Koreksi ditampilkan di akhir
+                            batch.
+                        </p>
+                    {/if}
                     <button class="btn-primary shrink-0" onclick={next}>
-                        {index + 1 >= total
-                            ? "Lihat Hasil"
-                            : "Soal berikutnya →"}
+                        {questions.some((q) => !q.answered)
+                            ? "Soal berikutnya →"
+                            : "Lihat Hasil"}
                     </button>
                 </div>
             {/if}
@@ -673,25 +805,23 @@
             </p>
 
             <div class="mt-6 space-y-1.5 text-left">
-                {#each results as r, i}
+                {#each questions as q}
                     <div
-                        class="flex items-center gap-2 rounded-lg px-3 py-2 text-sm {r.correct
+                        class="flex items-center gap-2 rounded-lg px-3 py-2 text-sm {q.correct
                             ? 'bg-sage/10'
                             : 'bg-red-500/10'}"
                     >
                         <span
-                            class="font-bold {r.correct
+                            class="font-bold {q.correct
                                 ? 'text-sage'
-                                : 'text-red-500'}">{r.correct ? "✓" : "✕"}</span
+                                : 'text-red-500'}">{q.correct ? "✓" : "✕"}</span
                         >
                         <span class="font-jp font-semibold text-ink"
-                            >{r.word.kanji || r.word.furigana}</span
+                            >{q.word.kanji || q.word.furigana}</span
                         >
-                        <span class="text-navy/60"
-                            >({r.word.furigana})</span
-                        >
+                        <span class="text-navy/60">({q.word.furigana})</span>
                         <span class="ml-auto text-navy/70"
-                            >{(r.word.terjemahan || []).join(", ")}</span
+                            >{(q.word.terjemahan || []).join(", ")}</span
                         >
                     </div>
                 {/each}

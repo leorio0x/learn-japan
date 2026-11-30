@@ -30,21 +30,88 @@
 
 ### 1.2 Halaman tebak kotoba
 
-- pada halaman ini berikan toggle untuk hide kanji sehingga
-  hanya memunculkan furigana saja. (default = off)
-- toggle hide furigana (default = on)
-- ke 2 Status toggle (ON atau OFF) tetap
-  berlaku/diingat saat berpindah soal, melakukan refresh halaman,
-  atau berpindah menu/sesi sampai pengguna mengubah toggle itu sendiri secara manual.
-- setiap pertanyaan yang berupa tanggal/mengandung angka, otomatis sembunyikan kanjinya
-- toggle sembunyikan kanji tampil sepanjang pertanyaan, state tidak berubah sampai diubah secara manual
-- opsi memilih jumlah pertanyaan perbatch tebak-tebakan
-- keterangan total jumlah kotoba
-- pada pertanyaan dengan opsi pilihan ganda, susun 4 pilihan (A-D) yang
-  terdiri dari 1 jawaban benar + 3 distraktor. distraktor diambil dari
-  data terdekat sebelum/sesudah kotoba yang ditanyakan (bukan acak).
-  jika data sekitar tidak cukup, ambil dari data lain yang tersisa.
-- opsi filter atau pemilihan multi-lesson
+#### A. Pengaturan sesi & filter
+
+- Pemilihan Multi-Lesson: Pengguna dapat memilih satu atau
+  beberapa lesson sekaligus sebagai sumber soal latihan.
+- Keterangan Total Kotoba: Antarmuka menampilkan jumlah
+  kotoba yang tersedia pada lesson terpilih saat ini
+  (serta total keseluruhan kotoba sebagai informasi tambahan).
+- Opsi Jumlah Pertanyaan per Batch: Pengguna dapat menentukan
+  ukuran batch soal (misalnya 5, 10, 20, atau Semua kotoba pada filter terpilih).
+  Jika jumlah kotoba hasil filter lebih sedikit dari ukuran batch yang dipilih,
+  jumlah soal dalam batch otomatis menyesuaikan ke jumlah kotoba yang tersedia.
+
+#### B. Mode Koreksi & Navigasi Skip
+
+##### B1. Opsi Mode Koreksi ("Langsung Koreksi"):
+
+- ON: Jawaban langsung dievaluasi (betul/salah) segera setelah
+  pengguna memilih atau mengirimkan jawaban.
+- OFF: Evaluasi betul/salah tidak ditampilkan per soal,
+  melainkan ditampilkan sekaligus pada halaman rekap di akhir batch.
+
+##### B2. Fitur Skip & Kembali ke Soal yang Di-skip :
+
+- Pengguna dapat menekan tombol Skip pada soal yang sedang tampil
+  (tersedia pada mode Langsung Koreksi = ON maupun OFF).
+- Soal yang di-skip ditandai sebagai belum dijawab / ditunda (tidak langsung dihitung salah).
+- Pengguna dapat kembali mengerjakan soal yang di-skip melalui navigasi
+  nomor/daftar soal yang di-skip, atau soal tersebut akan otomatis
+  dimunculkan kembali sebelum batch dinyatakan selesai.
+
+#### C. Pengaturan Tampilan Teks (Kanji & Furigana)
+
+##### C1. Persistensi State Toggle
+
+Status Hide Kanji dan Hide Furigana disimpan secara persisten (misalnya menggunakan localStorage)
+dan tetap dipertahankan saat pengguna berpindah soal, melakukan refresh halaman, maupun
+berpindah menu/sesi, hingga diubah kembali secara manual oleh pengguna.
+
+##### C2. Toggle Hide Kanji
+
+- OFF: Menampilkan kanji seperti biasa.
+- ON: Menyembunyikan kanji sehingga hanya menampilkan bacaan kana/furigana.
+
+##### C3. Toggle Hide Furigana
+
+- ON: Menyembunyikan teks furigana/bacaan bantu.
+- OFF: Menampilkan teks furigana/bacaan bantu.
+
+##### C4. Aturan Kombinasi Toggle
+
+Apabila Hide Kanji = ON dan Hide Furigana = ON secara bersamaan, soal tetap ditampilkan
+dalam bentuk kana murni (hiragana/katakana tanpa anotasi furigana) agar soal tetap dapat dibaca
+
+##### C5. Aturan Otomatis untuk Tanggal / Mengandung Angka
+
+- Jika kotoba yang ditanyakan berupa tanggal atau mengandung angka (baik angka Arab maupun
+  kanji angka/penanggalan), tampilan kanji pada soal tersebut otomatis disembunyikan
+  hanya untuk soal tersebut.
+- Aturan otomatis ini tidak mengubah state toggle global, sehingga pada soal
+  berikutnya tampilan kembali mengikuti pengaturan manual terakhir pengguna.
+
+#### D. Mekanisme Pilihan Ganda (A–D) & Distraktor
+
+##### D1. Struktur Opsi
+
+Setiap soal pilihan ganda menampilkan 4 pilihan jawaban (A–D) yang terdiri dari 1 jawaban benar dan 3 distraktor.
+
+##### D2. Aturan Pemilihan Distraktor
+
+- 3 distraktor diambil dari entri terdekat sebelum dan sesudah kotoba target
+  berdasarkan urutan data/indeks pada lesson atau dataset aktif (bukan acak murni).
+
+- Kandidat distraktor yang memiliki arti identik dengan jawaban benar dilewati
+  untuk mencegah opsi ganda yang ambigu.
+
+- Jika jumlah kotoba di sekitar indeks target tidak mencukupi (misalnya berada
+  di awal/akhir daftar atau setelah melewati duplikat makna), kekurangannya
+  diambil dari kotoba lain yang tersedia pada pool soal aktif.
+
+##### D3. Pengacakan Posisi Opsi
+
+Posisi jawaban benar di antara pilihan A–D diacak pada setiap soal agar tidak selalu muncul pada huruf yang sama.
 
 ### 1.3 Halaman CRUD kotoba
 
