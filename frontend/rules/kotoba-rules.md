@@ -17,8 +17,25 @@
 - pagination hanya berlaku ketika display kotoba = semua
 - opsi untuk hide kanji, furigana, arti, contoh_percakapan
 - fitur search berdasarkan [kanji, furigana, arti]
+- setiap kotoba punya tombol toggle "lupa" di tampilan card, table, dan flashcard
+- kotoba yang ditandai ditampilkan pada panel ringkasan berisi jumlah serta daftar kotoba
+- tombol "latihan kotoba ditandai" pada panel mengarah ke halaman tebak kotoba dengan
+  sumber soal "kotoba ditandai"
+- tombol latihan nonaktif jika belum ada kotoba yang ditandai
 
-### 1.1 Halaman dokkai
+### 1.1 Penanda kotoba lupa (sementara)
+
+- tombol tandai berupa toggle (tandai lupa / batal tandai)
+- kotoba yang ditandai hanya disimpan sementara di frontend menggunakan sessionStorage,
+  tanpa backend dan tanpa mengubah data kotoba
+- yang disimpan cukup id kotoba, data lengkap diambil dari data yang sudah dimuat
+- penanda hilang otomatis ketika tab/browser ditutup
+- id kotoba yang tidak ditemukan pada data saat dimuat diabaikan
+- kotoba yang ditandai bisa dihapus satu per satu atau seluruhnya dari panel ringkasan
+- kotoba yang ditandai dapat dijadikan soal melalui halaman tebak kotoba
+  (sumber soal: kotoba ditandai)
+
+### 1.2 Halaman dokkai
 
 - pada halaman ini terdapat dokkai berupa cerita pendek yang memuat seluruh kotoba perlessonnya.
   data diambil dari data/dokkai/kotoba/[lesson].json
@@ -28,7 +45,7 @@
 - trigger dismiss toast dari floating-ui ketika klik dimanapun
 - Format paragraf tanpa spasi antar kata, mengikuti gaya penulisan bahasa Jepang
 
-### 1.2 Halaman tebak kotoba
+### 1.3 Halaman tebak kotoba
 
 #### A. Pengaturan sesi & filter
 
@@ -56,9 +73,8 @@
 - Pengguna dapat menekan tombol Skip pada soal yang sedang tampil
   (tersedia pada mode Langsung Koreksi = ON maupun OFF).
 - Soal yang di-skip ditandai sebagai belum dijawab / ditunda (tidak langsung dihitung salah).
-- Pengguna dapat kembali mengerjakan soal yang di-skip melalui navigasi
-  nomor/daftar soal yang di-skip, atau soal tersebut akan otomatis
-  dimunculkan kembali sebelum batch dinyatakan selesai.
+- Pengguna dapat kembali mengerjakan soal yang di-skip melalui tombol "sebelumnya" atau
+  soal tersebut akan otomatis dimunculkan kembali sebelum batch dinyatakan selesai.
 
 #### C. Pengaturan Tampilan Teks (Kanji & Furigana)
 
@@ -113,7 +129,7 @@ Setiap soal pilihan ganda menampilkan 4 pilihan jawaban (A–D) yang terdiri dar
 
 Posisi jawaban benar di antara pilihan A–D diacak pada setiap soal agar tidak selalu muncul pada huruf yang sama.
 
-### 1.3 Halaman CRUD kotoba
+### 1.4 Halaman CRUD kotoba
 
 - input "buku" tipe select dengan pilihan [minna no nihonggo 1, minna no nihonggo 2]
 - opsi bulk input (csv,excel,json) yang ditransformasi ke format data/format/kotoba.json

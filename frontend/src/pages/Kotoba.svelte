@@ -6,10 +6,13 @@
     import Percakapan from "../components/Percakapan.svelte";
     import DetailModal from "../components/DetailModal.svelte";
     import FeatureLinks from "../components/FeatureLinks.svelte";
+    import FeatureIcon from "../components/FeatureIcon.svelte";
+    import { kotobaMark } from "../lib/kotoba-mark.svelte.js";
 
     let { onNavigate = () => {} } = $props();
 
     let words = $state([]);
+    let allWords = $state([]);
     let lessons = $state([]);
     let detailItem = $state(null);
     let loading = $state(true);
@@ -80,6 +83,29 @@
     const flashCurrent = $derived(
         flashTotal ? filtered[Math.min(flashIndex, flashTotal - 1)] : null,
     );
+    const markedItems = $derived(
+        (allWords.length ? allWords : words).filter((w) =>
+            kotobaMark.has(w.id),
+        ),
+    );
+
+    function markButtonClass(active) {
+        return `inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold transition ${
+            active
+                ? "bg-sand text-ink shadow-sm"
+                : "border border-steel/30 bg-white text-navy hover:bg-cream/60"
+        }`;
+    }
+
+    function toggleMark(item) {
+        kotobaMark.toggle(item.id);
+    }
+
+    function startMarkedQuiz() {
+        if (!markedItems.length) return;
+        kotobaMark.requestQuiz();
+        onNavigate("quiz-kotoba");
+    }
 
     function resetFlash() {
         flashIndex = 0;
@@ -139,6 +165,11 @@
                 lesson = lessons.length ? lessons[0] : "all";
             }
             await reload();
+            try {
+                allWords = await fetchWords("all");
+            } catch {
+                // panel kotoba ditandai tetap memakai data lesson aktif
+            }
             page = 1;
         } catch (e) {
             error = e.message;
@@ -247,6 +278,73 @@
         />
     </div>
 
+    {#if kotobaMark.count}
+        <div class="card mb-4 border-sand/70 p-4">
+            <div
+                class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"
+            >
+                <div>
+                    <p class="text-sm font-semibold text-ink">
+                        Kotoba ditandai lupa
+                    </p>
+                    <p class="mt-0.5 text-xs text-navy/60">
+                        {markedItems.length} kotoba · tersimpan sementara di tab
+                        ini
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <button
+                        type="button"
+                        class="btn-ghost px-3 py-1.5 text-xs"
+                        onclick={() => kotobaMark.clear()}
+                    >
+                        Hapus semua
+                    </button>
+                    <button
+                        type="button"
+                        class="btn-primary px-3 py-1.5 text-xs"
+                        onclick={startMarkedQuiz}
+                        disabled={!markedItems.length}
+                    >
+                        Latihan kotoba ditandai
+                    </button>
+                </div>
+            </div>
+            {#if markedItems.length}
+                <ul class="mt-3 flex flex-wrap gap-2">
+                    {#each markedItems as w (w.id)}
+                        <li
+                            class="flex items-center gap-2 rounded-lg border border-navy/10 bg-cream/50 px-2.5 py-1.5"
+                        >
+                            <span class="font-jp text-sm font-bold text-ink"
+                                >{w.kanji || w.furigana}</span
+                            >
+                            <span class="font-jp text-[11px] text-navy/60"
+                                >{w.furigana}</span
+                            >
+                            <span
+                                class="max-w-[9rem] truncate text-[11px] text-sage"
+                                >{(w.terjemahan || []).join(", ")}</span
+                            >
+                            <button
+                                type="button"
+                                class="ml-1 flex h-5 w-5 items-center justify-center rounded-full text-navy/50 transition hover:bg-navy/10 hover:text-navy"
+                                aria-label="Hapus tanda {w.kanji}"
+                                onclick={() => kotobaMark.remove(w.id)}
+                            >
+                                ×
+                            </button>
+                        </li>
+                    {/each}
+                </ul>
+            {:else}
+                <p class="mt-2 text-xs text-navy/50">
+                    Kotoba yang ditandai tidak ditemukan pada data saat ini.
+                </p>
+            {/if}
+        </div>
+    {/if}
+
     {#if loading}
         <div class="card p-12 text-center text-navy/60">
             <span class="animate-pulse">Memuat data...</span>
@@ -313,7 +411,16 @@
                             {/if}
                         </div>
                     </div>
-                    <div class="mt-2.5">
+                    <div class="mt-2.5 flex flex-wrap gap-2">
+                        <button
+                            type="button"
+                            class={markButtonClass(kotobaMark.has(w.id))}
+                            aria-pressed={kotobaMark.has(w.id)}
+                            onclick={() => toggleMark(w)}
+                        >
+                            <FeatureIcon name="mark" class="h-3.5 w-3.5" />
+                            {kotobaMark.has(w.id) ? "Ditandai" : "Tandai lupa"}
+                        </button>
                         <button
                             type="button"
                             class="rounded-lg bg-sage px-3 py-1.5 text-xs font-semibold text-cream shadow-sm transition hover:opacity-90"
@@ -385,13 +492,31 @@
                                     </td>
                                 {/if}
                                 <td class="px-4 py-3 align-top">
-                                    <button
-                                        type="button"
-                                        class="whitespace-nowrap rounded-lg px-2.5 py-1 text-xs font-semibold text-steel transition hover:bg-navy/5 hover:text-navy"
-                                        onclick={() => (detailItem = w)}
-                                    >
-                                        Lihat detail
-                                    </button>
+                                    <div class="flex flex-col gap-1.5">
+                                        <button
+                                            type="button"
+                                            class={markButtonClass(
+                                                kotobaMark.has(w.id),
+                                            )}
+                                            aria-pressed={kotobaMark.has(w.id)}
+                                            onclick={() => toggleMark(w)}
+                                        >
+                                            <FeatureIcon
+                                                name="mark"
+                                                class="h-3.5 w-3.5"
+                                            />
+                                            {kotobaMark.has(w.id)
+                                                ? "Ditandai"
+                                                : "Lupa"}
+                                        </button>
+                                        <button
+                                            type="button"
+                                            class="whitespace-nowrap rounded-lg px-2.5 py-1 text-xs font-semibold text-steel transition hover:bg-navy/5 hover:text-navy"
+                                            onclick={() => (detailItem = w)}
+                                        >
+                                            Lihat detail
+                                        </button>
+                                    </div>
                                 </td>
                             </tr>
                         {/each}
@@ -487,7 +612,18 @@
                 </button>
             </div>
 
-            <div class="mt-3 text-center">
+            <div class="mt-3 flex flex-wrap justify-center gap-2">
+                <button
+                    type="button"
+                    class={markButtonClass(kotobaMark.has(flashCurrent.id))}
+                    aria-pressed={kotobaMark.has(flashCurrent.id)}
+                    onclick={() => toggleMark(flashCurrent)}
+                >
+                    <FeatureIcon name="mark" class="h-3.5 w-3.5" />
+                    {kotobaMark.has(flashCurrent.id)
+                        ? "Ditandai"
+                        : "Tandai lupa"}
+                </button>
                 <button
                     type="button"
                     class="rounded-lg bg-sage px-3 py-1.5 text-xs font-semibold text-cream shadow-sm transition hover:opacity-90"

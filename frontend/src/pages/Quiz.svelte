@@ -9,6 +9,7 @@
         distractorItems,
     } from "../lib/quiz.js";
     import Furigana from "../components/Furigana.svelte";
+    import { kotobaMark } from "../lib/kotoba-mark.svelte.js";
 
     const KANJI_FLAG_KEY = "lj:quiz-hide-kanji";
     const FURIGANA_FLAG_KEY = "lj:quiz-hide-furigana";
@@ -37,6 +38,7 @@
     let error = $state("");
 
     let phase = $state("setup");
+    let source = $state("all");
     let direction = $state("random");
     let answerType = $state("choice");
     let instantCorrection = $state(true);
@@ -55,6 +57,7 @@
     let answered = $state(false);
 
     const lessons = $derived(uniqueSortedLessons(words));
+    const markedItems = $derived(words.filter((w) => kotobaMark.has(w.id)));
     const lessonGroups = $derived.by(() => {
         const bookOf = new Map();
         for (const w of words) {
@@ -94,11 +97,10 @@
     const accuracy = $derived(
         total ? Math.round((correctCount / total) * 100) : 0,
     );
-    const skippedIndexes = $derived(
-        questions
-            .map((q, i) => (!q.answered && q.skipped ? i : -1))
-            .filter((i) => i >= 0),
-    );
+    const sourceOptions = [
+        { id: "all", label: "Semua kotoba" },
+        { id: "marked", label: "Kotoba ditandai" },
+    ];
 
     const directionOptions = [
         { id: "jp-id", label: "日本語 → Indonesia" },
@@ -118,7 +120,10 @@
         { value: 0, label: "Semua" },
     ];
 
-    onMount(load);
+    onMount(() => {
+        if (kotobaMark.consumeQuizRequest()) source = "marked";
+        load();
+    });
 
     function toggleKanji() {
         hideKanji = !hideKanji;
@@ -143,9 +148,15 @@
     }
 
     function lessonPool() {
+        if (source === "marked") return markedItems;
         if (!selectedLessons.length) return words;
         const chosen = new Set(selectedLessons);
         return words.filter((w) => chosen.has(String(w.lesson)));
+    }
+
+    function setSource(value) {
+        source = value;
+        if (value === "marked") batchSize = 0;
     }
 
     function toggleLesson(value) {
@@ -319,6 +330,10 @@
         goTo(target);
     }
 
+    function prev() {
+        if (index > 0) goTo(index - 1);
+    }
+
     function skip() {
         const q = current;
         if (!q || q.answered) return;
@@ -375,6 +390,41 @@
         </div>
 
         <div class="card space-y-5 p-4 sm:p-6">
+            <div>
+                <p class="label">Sumber soal</p>
+                <div class="flex flex-wrap gap-2">
+                    {#each sourceOptions as s}
+                        <button
+                            type="button"
+                            class="rounded-full px-3.5 py-1.5 text-xs font-semibold transition sm:text-sm {source ===
+                            s.id
+                                ? 'bg-navy text-cream shadow-sm'
+                                : 'border border-steel/30 bg-white text-navy hover:bg-cream/60'}"
+                            onclick={() => setSource(s.id)}
+                        >
+                            {s.label}
+                        </button>
+                    {/each}
+                </div>
+                {#if source === "marked"}
+                    <p class="mt-2 text-xs text-navy/50">
+                        {markedItems.length} kotoba ditandai · tersimpan
+                        sementara di tab ini
+                    </p>
+                {/if}
+            </div>
+
+            {#if source === "marked" && !markedItems.length}
+                <div class="rounded-xl bg-cream/60 px-4 py-8 text-center">
+                    <p class="text-sm font-semibold text-ink">
+                        Belum ada kotoba yang ditandai
+                    </p>
+                    <p class="mt-1 text-xs text-navy/60">
+                        Tandai kotoba yang kamu lupa dari halaman Kotoba terlebih
+                        dahulu.
+                    </p>
+                </div>
+            {:else}
             <div>
                 <p class="label">Arah terjemahan</p>
                 <div class="flex flex-wrap gap-2">
@@ -438,6 +488,7 @@
                 </p>
             </div>
 
+            {#if source === "all"}
             <div>
                 <div class="flex items-center justify-between gap-2">
                     <p class="label mb-0">Lesson</p>
@@ -499,6 +550,7 @@
                         : "Semua lesson akan digunakan"}
                 </p>
             </div>
+            {/if}
 
             <div>
                 <label class="label" for="batch">Jumlah soal per batch</label>
@@ -513,14 +565,18 @@
                 class="flex flex-wrap items-center justify-between gap-3 border-t border-navy/10 pt-4"
             >
                 <p class="text-sm text-navy/60">
-                    {lessonPool().length} kotoba tersedia
-                    <span class="text-navy/40"
-                        >(dari {words.length} total)</span
-                    >
-                    {#if selectedLessons.length}
+                    {#if source === "all"}
+                        {lessonPool().length} kotoba tersedia
                         <span class="text-navy/40"
-                            >&middot; Lesson {lessonSummary}</span
+                            >(dari {words.length} total)</span
                         >
+                        {#if selectedLessons.length}
+                            <span class="text-navy/40"
+                                >&middot; Lesson {lessonSummary}</span
+                            >
+                        {/if}
+                    {:else}
+                        {lessonPool().length} kotoba ditandai
                     {/if}
                 </p>
                 <button
@@ -529,6 +585,7 @@
                     disabled={!lessonPool().length}>Mulai Quiz</button
                 >
             </div>
+            {/if}
         </div>
     {:else if phase === "playing" && current}
         <div class="mb-4">
@@ -615,23 +672,14 @@
         <div
             class="mb-3 flex flex-wrap items-center justify-between gap-2"
         >
-            <div class="flex flex-wrap items-center gap-1.5">
-                {#if skippedIndexes.length}
-                    <span
-                        class="text-[11px] font-semibold uppercase tracking-wide text-navy/40"
-                        >Di-skip:</span
-                    >
-                    {#each skippedIndexes as i}
-                        <button
-                            type="button"
-                            class="rounded-full border border-amber-300 bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-800 transition hover:bg-amber-100"
-                            onclick={() => goTo(i)}
-                        >
-                            Soal {i + 1}
-                        </button>
-                    {/each}
-                {/if}
-            </div>
+            <button
+                type="button"
+                class="btn-ghost text-xs disabled:cursor-not-allowed disabled:opacity-40"
+                onclick={prev}
+                disabled={index === 0}
+            >
+                ‹ Sebelumnya
+            </button>
             {#if !answered}
                 <button
                     type="button"
